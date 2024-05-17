@@ -2,5 +2,8 @@
 
 `goofy:is[type]Enabled()` will check if logging the log type is enabled. Replace `[type]` with one of the available types and capitalize it's first letter
 
-Available types: `debug`, `info`, `warn`, `error`, `trace`  
+<hr>
+
+Available types: `debug`, `info`, `warn`, `error`, `trace`
+
 `debug` and `trace` are disabled by default (this is a Minecraft thing, not an us thing)
