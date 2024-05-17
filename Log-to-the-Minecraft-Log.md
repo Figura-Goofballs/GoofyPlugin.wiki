@@ -1,6 +1,6 @@
 # Logging to the Minecraft log
 
-If your script prints a large amount of debug information, you likely do not want it to fill up chat. You can use the functions `goofy:logToLog(...)` to print text to the Minecraft log, which will appear in your launcher and latest.log, but not chat. However, logging will only be enabled if [TODO PoolloverNathan]. You can use `goofy:isLogEnabled()` to check if logging is enabled.
+If your script prints a large amount of debug information, you likely do not want it to fill up chat. You can use the functions `goofy:infoToLog(...)` to print text to the Minecraft log, which will appear in your launcher and latest.log, but not chat. However, logging will only be enabled if you have the permission (and if on non host, the client has log others enabled). You can use `goofy:isInfoEnabled()` to check if logging is enabled.
 
 ## Alternative Log Types
 
