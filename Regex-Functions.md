@@ -1,6 +1,24 @@
-`goofy:regexMatch(str, pattern)`: Returns all matches in `str` based on `pattern` (a Java flavor regex pattern)
+# Regex Functions
+`goofy:regexMatch(str, pattern)`: Returns all matches in `str` based on `pattern` (a  Java flavor regex pattern)
 
-`goofy:regexSub(str, pattern, replacement)`: Returns a string with all matches of `pattern` (a Java flavor regex pattern) in `str` replaced with `replacement`
+`goofy:regexSub(str, pattern, replacement)`: Returns a string with all matches of `pattern` (a  Java flavor regex pattern) in `str` replaced with `replacement`
+
+
+Here's an example on the usage of this:
+
+```lua
+local inputString = "www.google.com https://example.com/test/ garbage data"
+
+for _, v in ipairs(goofy:regexMatch(inputString, "") do
+    print("Got url " .. v)
+end
+```
+
+The output would be:
+```
+Got url www.google.com
+Got url example.com/test/
+```
 
 <hr>
 
